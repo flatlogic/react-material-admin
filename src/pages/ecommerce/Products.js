@@ -255,7 +255,7 @@ const Product = () => {
                           {rows[productId - 1].title}
                         </Typography>
                         <Typography>
-                          {rows[productId].subtitle}
+                          {rows[productId - 1].subtitle}
                         </Typography>
                       </>
                     }{" "}
@@ -270,7 +270,7 @@ const Product = () => {
 
                     <>
                         <Typography weight="medium">
-                          ${rows[productId].price}
+                          ${rows[productId - 1].price}
                         </Typography>
                       </>
                     }{" "}
